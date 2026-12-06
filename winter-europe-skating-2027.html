@@ -489,6 +489,78 @@
         height: 44px;
       }
     }
+    .about-person {
+  margin: 28px 0;
+  padding: 24px;
+  background: var(--dim);
+  border: 1px solid rgba(42, 33, 24, .12);
+  border-radius: 4px;
+}
+
+.about-person-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.about-person h3 {
+  margin: 6px 0 0;
+  font: 600 26px Lora, serif;
+  color: var(--ink);
+}
+
+.about-mark {
+  font-size: 30px;
+  opacity: .7;
+}
+
+.about-person p {
+  margin: 12px 0;
+}
+
+.about-person-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.about-person-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 13px 12px;
+  border: 1px solid rgba(42, 33, 24, .2);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 13px;
+  transition: background .2s ease;
+}
+
+.about-person-links a:hover {
+  background: rgba(255, 255, 255, .45);
+}
+
+.about-person-links a span:first-child {
+  color: var(--soft);
+  font: 11px 'JetBrains Mono', monospace;
+}
+
+.about-person-links a span:last-child {
+  font-size: 17px;
+}
+
+@media (max-width: 480px) {
+  .about-person {
+    padding: 18px;
+  }
+
+  .about-person-links {
+    grid-template-columns: 1fr;
+  }
+}
   </style>
 </head>
 <body>
