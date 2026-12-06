@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Китай и Малайзия — ПЕК
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+  <style>
+   :root {
+  --ink:#1C2B39;
+  --paper:#F5EFE0;
+  --dim:#ECE4D0;
+  --red:#B8442F;
+  --green:#5C7A6E;
+  --txt:#2A2118;
+  --soft:#6B5F4E;
+  --line:#D4CBB8
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0
+}
+
+body {
+  background:var(--paper);
+  color:var(--txt);
+  font:15px/1.55 Inter,sans-serif
+}
+
+.wrap {
+  max-width:640px;
+  margin:auto;
+  padding:0 20px
+}
+
+.back {
+  display:inline-block;
+  padding:22px 0 0;
+  color:var(--soft);
+  font:12px 'JetBrains Mono',monospace;
+  text-decoration:none
+}
+
+.hero {
+  padding:22px 0 30px
+}
+
+.flags {
+  font-size:30px;
+  margin-bottom:16px
+}
+
+.eyebrow,.city,.label {
+  font:10.5px 'JetBrains Mono',monospace;
+  letter-spacing:.1em;
+  text-transform:uppercase
+}
+
+.eyebrow {
+  color:var(--red);
+  margin-bottom:10px
+}
+
+h1 {
+  font:500 clamp(32px,8vw,43px)/1.14 Lora,serif;
+  color:var(--ink)
+}
+
+h1 em {
+  color:var(--red);
+  font-weight:400
+}
+
+.lead {
+  color:var(--soft);
+  margin-top:14px;
+  line-height:1.65
+}
+
+.ticket {
+  margin-top:22px;
+  background:var(--ink);
+  color:var(--paper);
+  border-radius:6px;
+  padding:18px 20px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px 12px;
+  position:relative;
+  overflow:hidden
+}
+
+.ticket:after {
+  content:"";
+  position:absolute;
+  right:50%;
+  top:0;
+  bottom:0;
+  width:1px;
+  background-image:repeating-linear-gradient(to bottom,rgba(245,239,224,.4) 0 4px,transparent 4px 9px)
+}
+
+.ticket b {
+  display:block;
+  font:9px 'JetBrains Mono',monospace;
+  letter-spacing:.1em;
+  opacity:.65;
+  text-transform:uppercase;
+  margin-bottom:4px
+}
+
+.ticket span {
+  font-weight:600
+}
+
+.ticket .ticket-price span {
+  font:600 22px Lora,serif;
+  color:#E8B4A8
+}
+
+.perf {
+  display:flex;
+  gap:7px;
+  overflow:hidden;
+  padding:24px 0
+}
+
+.perf i {
+  width:7px;
+  height:7px;
+  flex:none;
+  border-radius:50%;
+  background:var(--dim);
+  border:1px solid var(--line)
+}
+
+.label {
+  color:var(--green);
+  padding:4px 0 17px
+}
+
+.about p {
+  color:var(--soft);
+  font-size:14px;
+  margin-bottom:9px;
+  line-height:1.65
+}
+
+.day {
+  position:relative;
+  padding:22px 0 22px 54px;
+  border-bottom:1px dashed var(--line)
+}
+
+.day:last-child {
+  border:0
+}
+
+.num {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:40px;
+  height:40px;
+  border:1.5px solid var(--ink);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font:700 12px 'JetBrains Mono',monospace;
+  color:var(--ink)
+}
+
+.city {
+  color:var(--green);
+  font-size:10px;
+  margin-bottom:5px
+}
+
+h3 {
+  font:500 19px/1.3 Lora,serif;
+  color:var(--ink);
+  margin-bottom:8px
+}
+
+.day p {
+  font-size:14px;
+  color:var(--soft);
+  line-height:1.62
+}
+
+.day p+p {
+  margin-top:8px
+}
+
+.price-options {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin:0 0 24px
+}
+
+.price-card {
+  background:var(--ink);
+  color:var(--paper);
+  padding:16px 17px;
+  border-radius:5px;
+  min-width:0
+}
+
+.price-card .kind {
+  display:block;
+  font:10px 'JetBrains Mono',monospace;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  opacity:.72;
+  margin-bottom:8px
+}
+
+.price-card strong {
+  display:block;
+  font:600 clamp(21px,5vw,27px) Lora,serif;
+  color:#E8B4A8;
+  white-space:nowrap
+}
+
+.price-card .detail {
+  display:block;
+  margin-top:5px;
+  font:12px/1.45 Inter,sans-serif;
+  color:var(--paper)
+}
+
+.flight {
+  background:var(--ink);
+  color:var(--paper);
+  padding:17px 18px;
+  border-radius:5px;
+  margin:12px 0 18px
+}
+
+.flight small {
+  display:block;
+  font:9px 'JetBrains Mono',monospace;
+  letter-spacing:.1em;
+  opacity:.7;
+  margin-bottom:6px
+}
+
+.flight strong {
+  font:600 23px Lora,serif;
+  color:#E8B4A8
+}
+
+.flight p {
+  font-size:12px;
+  color:#ddd2c0;
+  margin-top:4px
+}
+
+.checks {
+  list-style:none;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:13px
+}
+
+.checks li {
+  font-size:13.5px;
+  color:var(--soft);
+  padding:14px 15px 14px 42px;
+  position:relative;
+  background:rgba(236,228,208,.72);
+  border:1px solid var(--line);
+  border-radius:4px;
+  line-height:1.55
+}
+
+.checks li:before {
+  content:'✓';
+  position:absolute;
+  left:15px;
+  top:14px;
+  color:var(--green);
+  font-weight:700;
+  font-size:16px
+}
+
+.checks strong {
+  display:block;
+  color:var(--ink);
+  font:500 16px/1.3 Lora,serif;
+  margin-bottom:4px
+}
+
+.checks span {
+  display:block
+}
+
+.polaroid-gallery {
+  display:contents
+}
+
+.polaroid {
+  background:#fff;
+  padding:9px 9px 32px;
+  box-shadow:0 8px 20px rgba(28,43,57,.14),0 2px 5px rgba(28,43,57,.08);
+  width:100%;
+  max-width:240px;
+  margin:22px auto 26px;
+  position:relative;
+  transition:transform .3s ease
+}
+
+.polaroid:nth-child(odd) {
+  rotate:-3deg
+}
+
+.polaroid:nth-child(even) {
+  rotate:2.7deg
+}
+
+.polaroid:hover {
+  transform:scale(1.025);
+  rotate:0deg
+}
+
+.polaroid .frame {
+  aspect-ratio:1/1.03;
+  overflow:hidden;
+  background:var(--dim);
+  border:1px dashed rgba(42,33,24,.2)
+}
+
+.polaroid img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block
+}
+
+.polaroid .caption {
+  position:absolute;
+  bottom:8px;
+  left:8px;
+  right:8px;
+  text-align:center;
+  font:italic 13px Lora,serif;
+  color:var(--soft)
+}
+
+.highlights {
+  background:var(--dim);
+  padding:17px 18px;
+  border-radius:4px
+}
+
+.highlights ul {
+  list-style:none;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:11px 16px
+}
+
+.highlights li {
+  font-size:13px;
+  line-height:1.5;
+  color:var(--soft);
+  padding-left:17px;
+  position:relative
+}
+
+.highlights li:before {
+  content:'•';
+  position:absolute;
+  left:0;
+  color:var(--red);
+  font-size:17px;
+  line-height:1
+}
+
+.note {
+  background:var(--dim);
+  border-left:3px solid var(--red);
+  padding:15px 17px;
+  margin-top:18px;
+  color:var(--soft);
+  font-size:13.5px;
+  line-height:1.6
+}
+
+.note b {
+  display:block;
+  font:10px 'JetBrains Mono',monospace;
+  color:var(--red);
+  letter-spacing:.08em;
+  margin-bottom:6px
+}
+
+footer {
+  text-align:center;
+  padding:38px 0 52px
+}
+
+footer p {
+  font:italic 18px Lora,serif;
+  color:var(--ink);
+  margin-bottom:18px
+}
+
+.btn {
+  display:inline-block;
+  background:var(--ink);
+  color:var(--paper);
+  padding:14px 26px;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:600
+}
+
+.foot {
+  font:10px 'JetBrains Mono',monospace;
+  color:var(--soft);
+  margin-top:17px
+}
+
+@media(max-width:420px) {
+  .price-options {
+  grid-template-columns:1fr
+}
+
+.day {
+  padding-left:46px
+}
+
+.num {
+  width:34px;
+  height:34px
+}
+
+.checks {
+  grid-template-columns:1fr
+}
+
+.highlights ul {
+  grid-template-columns:1fr
+}
+
+.polaroid {
+  padding:7px 7px 29px;
+  max-width:230px
+}
+
+.polaroid .caption {
+  font-size:12px
+}
+
+.price strong {
+  font-size:21px
+}
+
+
+}
+
+@media print {
+  .back {
+  display:none
+}
+
+body {
+  print-color-adjust:exact;
+  -webkit-print-color-adjust:exact
+}
+
+
+}
+
+body:before {
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:.035;
+  z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")
+}
+
+.wrap {
+  position:relative;
+  z-index:2
+}
+  </style>
+ </head>
+ <body>
+  <main class="wrap">
+   <a class="back" href="https://pek-travel.ru">
+    ← ПЕК: все путешествия
+   </a>
+   <header class="hero">
+    <div class="flags">
+     🇨🇳 🇲🇾
+    </div>
+    <div class="eyebrow">
+     ПЕК: пить, есть и колесить
+    </div>
+    <h1>
+     Китай и
+     <em>
+      Малайзия
+     </em>
+    </h1>
+    <p class="lead">
+     Пекин · Куала-Лумпур · Пенанг
+    </p>
+    <p class="lead">
+     12 дней в двух странах — от пекинских хутунов и чайных улиц до уличной еды Пенанга, тропических садов и малайзийской кофейной культуры.
+    </p>
+    <div class="ticket">
+     <div>
+      <b>
+       Даты
+      </b>
+      <span>
+       13–24 марта 2027
+      </span>
+     </div>
+     <div>
+      <b>
+       Длительность
+      </b>
+      <span>
+       12 дней
+      </span>
+     </div>
+     <div>
+      <b>
+       Группа
+      </b>
+      <span>
+       до 8 участников
+      </span>
+     </div>
+     <div class="ticket-price">
+      <b>
+       Стоимость
+      </b>
+      <span>
+       от 134 500 ₽
+      </span>
+     </div>
+    </div>
+   </header>
+   <div class="perf">
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+   </div>
+   <section class="about">
+    <div class="label">
+     О путешествии
+    </div>
+    <p>
+     Это путешествие о городах через их еду, рынки, привычки и повседневную жизнь. В Пекине будем разбираться в китайской чайной культуре и пробовать местную кухню, в Куала-Лумпуре увидим, как устроена столица Малайзии, а на Пенанге познакомимся с кухней и культурой острова, где веками встречались разные традиции.
+    </p>
+    <p>
+     Маршрут сочетает прогулки по городам, природные места и гастрономические остановки. Без попытки успеть всё за один день — оставляем время, чтобы просто побыть в каждом городе.
+    </p>
+   </section>
+   <section>
+    <div class="label">
+     Главные впечатления
+    </div>
+    <div class="highlights">
+     <ul>
+      <li>
+       Императорский Пекин: Храм Неба, Запретный город и старые хутуны
+      </li>
+      <li>
+       Великая Китайская стена на участке Бадалин
+      </li>
+      <li>
+       Китайская чайная культура и знакомство с пекинской кухней
+      </li>
+      <li>
+       Современный Куала-Лумпур и его исторический центр
+      </li>
+      <li>
+       Мультикультурный Пенанг, уличное искусство и тропические сады
+      </li>
+      <li>
+       Местная кухня: от китайских пельменей до ньонья и наси кандар
+      </li>
+     </ul>
+    </div>
+   </section>
+   <div class="perf">
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+   </div>
+   <section>
+    <div class="label">
+     Программа по дням
+    </div>
+    <article class="day">
+     <div class="num">
+      1
+     </div>
+     <div class="city">
+      13 марта · Пекин
+     </div>
+     <h3>
+      Первый день в Китае
+     </h3>
+     <p>
+      Прилетаем рано утром, едем в отель и оставляем вещи. После дороги отправимся в Храм Неба — не только к главному храму, но и гулять по всему парковому комплексу. Здесь можно увидеть обычную жизнь Пекина: местные занимаются гимнастикой, танцуют, играют и просто проводят время в парке.
+     </p>
+     <p>
+      Вечером — китайские пельмени в ресторане.
+     </p>
+    </article>
+    <figure class="polaroid">
+     <div class="frame">
+      <img alt="Храм Неба в Пекине" loading="lazy" src="https://images.unsplash.com/photo-1769276658477-d1bffa14dbc0?auto=format&amp;fit=crop&amp;fm=jpg&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;ixlib=rb-4.1.0&amp;q=60&amp;w=1200"/>
+     </div>
+     <figcaption class="caption">
+      Пекин · Храм Неба
+     </figcaption>
+    </figure>
+    <article class="day">
+     <div class="num">
+      2
+     </div>
+     <div class="city">
+      14 марта · Пекин
+     </div>
+     <h3>
+      Запретный город и китайский чай
+     </h3>
+     <p>
+      Сегодня знакомимся с Запретным городом. После прогулки немного пройдёмся по центру и на метро отправимся на улицу Малиандао — пекинский район чайной торговли. Здесь познакомимся с китайским чаем и его культурой.
+     </p>
+     <p>
+      Вечером планируем попробовать утку по-пекински.
+     </p>
+    </article>
+    <article class="day">
+     <div class="num">
+      3
+     </div>
+     <div class="city">
+      15 марта · Пекин
+     </div>
+     <h3>
+      Великая Китайская стена и Дашилань
+     </h3>
+     <p>
+      Едем на участок Великой Китайской стены Бадалин. Он более популярный, зато до него проще добраться. После возвращения в Пекин отправимся на Дашилань — историческую торговую улицу, где можно погулять, посмотреть лавки и купить что-нибудь на память.
+     </p>
+     <p>
+      На ужин зайдём в местный ресторан и выберем блюда на месте — посмотрим меню и решим, что интереснее попробовать.
+     </p>
+    </article>
+    <figure class="polaroid">
+     <div class="frame">
+      <img alt="Великая Китайская стена на участке Бадалин" loading="lazy" src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/f0/1b/13/caption.jpg?h=480&amp;s=1&amp;w=720"/>
+     </div>
+     <figcaption class="caption">
+      Великая Китайская стена
+     </figcaption>
+    </figure>
+    <article class="day">
+     <div class="num">
+      4
+     </div>
+     <div class="city">
+      16 марта · Пекин
+     </div>
+     <h3>
+      Старый Пекин
+     </h3>
+     <p>
+      Оставим этот день для неспешной прогулки по старым кварталам и хутунам. Без гонки по достопримечательностям: посмотрим на город с улиц, заглянем в интересные переулки, пообедаем и оставим время на сборы перед перелётом.
+     </p>
+    </article>
+    <article class="day">
+     <div class="num">
+      5
+     </div>
+     <div class="city">
+      17 марта · Куала-Лумпур
+     </div>
+     <h3>
+      Первые огни города
+     </h3>
+     <p>
+      Перелетаем из Пекина в Куала-Лумпур. Вечером отправимся к башням Петронас — хочется увидеть их в вечерней подсветке.
+     </p>
+    </article>
+    <figure class="polaroid">
+     <div class="frame">
+      <img alt="Национальная мечеть и башни Куала-Лумпура" loading="lazy" src="https://cdn2.veltra.com/ptr/20201007052355_574772735_2108_0.jpg?impolicy=custom&amp;imwidth=800"/>
+     </div>
+     <figcaption class="caption">
+      Куала-Лумпур
+     </figcaption>
+    </figure>
+    <article class="day">
+     <div class="num">
+      6
+     </div>
+     <div class="city">
+      18 марта · Куала-Лумпур
+     </div>
+     <h3>
+      От башен к старому городу
+     </h3>
+     <p>
+      Сегодня отправимся гулять от района башен Петронас в сторону исторического центра Куала-Лумпура. Будем знакомиться с городом пешком, смотреть на то, как рядом уживаются современная архитектура и старые кварталы, и по пути остановимся на местную еду.
+     </p>
+    </article>
+    <article class="day">
+     <div class="num">
+      7
+     </div>
+     <div class="city">
+      19 марта · Куала-Лумпур
+     </div>
+     <h3>
+      Мечеть и Парк птиц
+     </h3>
+     <p>
+      Сначала посетим Национальную мечеть Малайзии. Для гостей здесь предусмотрена подходящая одежда, так что можно будет примерить местный вариант «джедайского плаща». Затем отправимся в Парк птиц — большой тропический парк, где многие птицы свободно перемещаются по открытым пространствам.
+     </p>
+    </article>
+    <article class="day">
+     <div class="num">
+      8
+     </div>
+     <div class="city">
+      20 марта · Пенанг
+     </div>
+     <h3>
+      Знакомство с Джорджтауном
+     </h3>
+     <p>
+      Перелетаем на Пенанг и отправляемся в Джорджтаун. После дороги — короткая прогулка по окрестностям, чтобы освоиться в городе.
+     </p>
+     <p>
+      На ужин — жареная лапша в одном из местных заведений.
+     </p>
+    </article>
+    <figure class="polaroid">
+     <div class="frame">
+      <img alt="Уличная живопись Джорджтауна на Пенанге" loading="lazy" src="https://images.mindtrip.ai/attractions/2ef9/4b4d/ffc8/9814/7cb5/0c19/c0f9/c1a8"/>
+     </div>
+     <figcaption class="caption">
+      Пенанг · Джорджтаун
+     </figcaption>
+    </figure>
+    <article class="day">
+     <div class="num">
+      9
+     </div>
+     <div class="city">
+      21 марта · Пенанг
+     </div>
+     <h3>
+      Сад специй и культурные кварталы
+     </h3>
+     <p>
+      Отправимся в Tropical Spice Garden — тропический сад, посвящённый специям и растениям региона. После возвращения в Джорджтаун погуляем по китайскому и индийскому кварталам, посмотрим уличное искусство и поговорим о том, как на Пенанге переплелись разные культуры. В том числе разберёмся, почему местная китайская община сохраняет свои пищевые традиции в стране с мусульманским большинством.
+     </p>
+    </article>
+    <figure class="polaroid">
+     <div class="frame">
+      <img alt="Тропическая зелень сада специй на Пенанге" loading="lazy" src="https://www.pelago.com/img/products/MY-Malaysia/penang-half-day-city-tour-including-tropical-spice-garden/7e0c7d4c-2e94-4446-99d6-ae5a77e242c4_penang-half-day-city-tour-including-tropical-spice-garden-large.jpg"/>
+     </div>
+     <figcaption class="caption">
+      Tropical Spice Garden
+     </figcaption>
+    </figure>
+    <article class="day">
+     <div class="num">
+      10
+     </div>
+     <div class="city">
+      22 марта · Пенанг
+     </div>
+     <h3>
+      Бабочки и культура кофе
+     </h3>
+     <p>
+      Сегодня едем в Entopia — большой сад бабочек и природный комплекс. Вернувшись в Джорджтаун, посвятим время местной кофейной культуре: заглянем в копитиам, поговорим о традиционном приготовлении кофе и попробуем местные варианты напитка.
+     </p>
+    </article>
+    <article class="day">
+     <div class="num">
+      11
+     </div>
+     <div class="city">
+      23 марта · Пенанг
+     </div>
+     <h3>
+      Ньонья-кухня и Пенанг-Хилл
+     </h3>
+     <p>
+      Начнём день без спешки — с позднего завтрака в Moh Teng Pheow Nyonya Koay. Познакомимся с ньонья-кухней, в которой смешались китайские и малайские кулинарные традиции. Затем отправимся на Пенанг-Хилл и поднимемся на вершину на фуникулёре.
+     </p>
+     <p>
+      Вечером — прощальный ужин с наси кандар.
+     </p>
+    </article>
+    <figure class="polaroid">
+     <div class="frame">
+      <img alt="Фуникулёр Пенанг-Хилл среди тропической зелени" loading="lazy" src="https://holidaysg.com/storage/blogs/DhUBvmRHXrEDffeITwNDkzAiraDNYMHt8vhyIGb6.png"/>
+     </div>
+     <figcaption class="caption">
+      Пенанг-Хилл
+     </figcaption>
+    </figure>
+    <article class="day">
+     <div class="num">
+      12
+     </div>
+     <div class="city">
+      24 марта · Пенанг
+     </div>
+     <h3>
+      Возвращение домой
+     </h3>
+     <p>
+      Завершаем путешествие и вылетаем домой из Пенанга.
+     </p>
+    </article>
+   </section>
+   <div class="perf">
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+   </div>
+   <section>
+    <div class="label">
+     Стоимость участия
+    </div>
+    <div class="price-options">
+     <div class="price-card">
+      <span class="kind">
+       Одноместное размещение
+      </span>
+      <strong>
+       160 000 ₽
+      </strong>
+      <span class="detail">
+       Стоимость за одного участника
+      </span>
+     </div>
+     <div class="price-card">
+      <span class="kind">
+       Двухместное размещение
+      </span>
+      <strong>
+       134 500 ₽
+      </strong>
+      <span class="detail">
+       С человека при размещении вдвоём
+      </span>
+     </div>
+    </div>
+    <div class="label">
+     Что входит в стоимость
+    </div>
+    <ul class="checks">
+     <li>
+      <strong>
+       Проживание с завтраками
+      </strong>
+      <span>
+       Проживание на всём маршруте в Пекине, Куала-Лумпуре и на Пенанге. Завтраки включены.
+      </span>
+     </li>
+     <li>
+      <strong>
+       Сопровождение на протяжении всего путешествия
+      </strong>
+      <span>
+       Я буду с группой на всём маршруте — во время переездов между городами, прогулок и запланированной программы.
+      </span>
+     </li>
+     <li>
+      <strong>
+       Групповые трансферы из аэропортов
+      </strong>
+      <span>
+       Организованные трансферы для группы по маршруту, чтобы не разбираться с дорогой и багажом каждому самостоятельно.
+      </span>
+     </li>
+    </ul>
+    <div class="note">
+     <b>
+      Оплачивается отдельно
+     </b>
+     Авиабилеты, питание (кроме завтраков), входные билеты и активности, городской транспорт и медицинская страховка.
+     <br/>
+     <br/>
+     Визы для этого маршрута не требуются.
+    </div>
+   </section>
+   <div class="perf">
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+    <i>
+    </i>
+   </div>
+   <footer>
+    <p>
+     До встречи в путешествии!
+    </p>
+    <a class="btn" href="https://t.me/kirillpekov">
+     Написать в Telegram
+    </a>
+    <div class="foot">
+     @kirillpekov · ПЕК: пить, есть и колесить
+     <br/>
+     pek-travel.ru · t.me/beereattravel
+     <br/>
+     <span style="opacity:.65">
+      Иллюстративные фото:
+      <a href="https://unsplash.com/photos/the-temple-of-heaven-in-beijing-with-many-visitors-ZZgVtMff1Gk">
+       Unsplash
+      </a>
+      ·
+      <a href="https://www.tripadvisor.com/AttractionProductReview-g294212-d11460717-Group_Day_Tour_of_Badaling_Great_Wall_and_Ming_Tombs-Beijing.html">
+       Tripadvisor
+      </a>
+      ·
+      <a href="https://www.veltra.com/jp/asia/malaysia/kuala_lumpur/a/7773">
+       Veltra
+      </a>
+      ·
+      <a href="https://mindtrip.ai/attraction/george-town-penang/overhead-umbrellas-alley-street-art/at-Bqkn9C4X">
+       Mindtrip
+      </a>
+      ·
+      <a href="https://www.pelago.com/en-MY/activity/p2q06q7xj-penang-half-day-city-tour-including-tropical-spice-garden-george-town/">
+       Pelago
+      </a>
+      ·
+      <a href="https://holidaysg.com/blogs/penang-hill-tickets-guide-everything-you-need-to-know-before-visiting">
+       HolidaySG
+      </a>
+     </span>
+    </div>
+   </footer>
+  </main>
+  <button aria-label="Вернуться назад" class="floating-back-btn" onclick="window.history.back()" title="Вернуться назад">
+   <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
+    <line x1="19" x2="5" y1="12" y2="12">
+    </line>
+    <polyline points="12 19 5 12 12 5">
+    </polyline>
+   </svg>
+  </button>
+  <style>
+   .floating-back-btn {
+  position:fixed;
+  bottom:25px;
+  left:25px;
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  background:#fff;
+  color:#2b2b2b;
+  border:1px solid rgba(0,0,0,.08);
+  box-shadow:0 4px 14px rgba(28,43,57,.16);
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:999;
+  transition:transform .3s ease,background-color .3s ease,color .3s ease
+}
+
+.floating-back-btn svg {
+  width:20px;
+  height:20px
+}
+
+.floating-back-btn:hover {
+  background:#2b2b2b;
+  color:#fff;
+  transform:scale(1.08)
+}
+
+@media(max-width:480px) {
+  .floating-back-btn {
+  bottom:20px;
+  left:20px;
+  width:44px;
+  height:44px
+}
+
+.floating-back-btn svg {
+  width:18px;
+  height:18px
+}
+
+
+}
+  </style>
+ </body>
+</html>
